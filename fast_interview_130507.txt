@@ -1,0 +1,45 @@
+Fast Interview Report
+Q1: Given a list of integers, how would you find the median?
+A1: so the list of integers is given and I now want to find the median so I would add all the integers from the list one by one and divide by the number of the elements of the list so I will get the variable
+
+Q2: ...find the largest contiguous sub-array sum.
+A2: how to finding the largest continuous service some I would create one map variable and I would initialise between the zero value that the zero sum is what at the beginning now I would travel a window over all the elements and create one local variable minimum sum I would add those element into the sum and will find the complement that is the target minus the current sum and will check that in the map if it's there in the map
+
+Q3: Describe a time you had to debug a particularly complex or difficult issue. What made it complex, and what steps did you take to resolve it?
+A3: rainy got a time where I have to particularly Complex a difficult situation was so Complex so but I did not just given up on it I started resolving it first of all I blended into a smaller sections and one by one I started debugging it sometimes I had asked for the help with my seniors and if I also not got it I have watched tutorials on the YouTube after that I have also refer to some AI agents also this was the time
+
+Q4: Describe a time you disagreed with a technical decision and how you handled it.
+A4: technical decision working and give us some from criteria like what we have to develop using the text tag but there was a problem that it was based on social code and we were not able to implement it properly so we have a discussion on them it was not disagree or suggested that there is a better option available so after all the discussion with the help of guidance
+
+Q5: Explain a time you had to debug a complex problem, and what tools or techniques you used.
+A5: Complex problems so at that I had gotten one UI project and when I run it on the console I found that the call for the given function was going in a infinite loop and I had to debug that so I use debugger in various part of the food and one by one just unit tested it one by one I was manually testing it by clicking on the various sections and was checking the debugger output of the constitution
+
+Feedback: Okay, here's a quick analysis of the interview responses, keeping in mind this is based solely on the text provided:
+
+**Overall Score: 4/10**
+
+The candidate demonstrates some problem-solving thinking, but the answers lack clarity, precision, and efficient solutions. The communication is also a major weakness.
+
+**Strengths:**
+
+1.  **Attempt at Problem Solving:** The candidate attempts to provide solutions to the technical questions, suggesting they can engage with the problem-solving process. For example, in Q2, they mention a map and window, hinting at a sliding window approach (though the explanation is unclear).
+2.  **Willingness to Learn:**  In Q3, the candidate mentions using various resources like seniors, tutorials, and AI agents to learn and overcome challenges. This shows a willingness to learn and seek help.
+
+**Improvements:**
+
+1.  **Technical Accuracy and Clarity:** The technical explanations are unclear, inaccurate, and often nonsensical. The description of the median (Q1) is fundamentally incorrect, and the description of the maximum subarray sum (Q2) is difficult to understand and likely flawed.  The candidate needs to significantly improve their understanding of fundamental algorithms and data structures and be able to explain them clearly.
+2.  **Communication Skills:**  The responses are poorly articulated, grammatically incorrect, and difficult to follow.  The candidate needs to practice clear and concise communication, especially when describing technical concepts.  Using proper terminology is critical.
+
+**Next Steps:**
+
+1.  **Focus on Fundamentals:**  The candidate needs to dedicate time to solidifying their understanding of core data structures (arrays, linked lists, trees, graphs, hash maps) and algorithms (sorting, searching, dynamic programming). Practice coding these from scratch and understand their time and space complexity.
+2.  **Practice Technical Communication:**  The candidate should practice explaining technical concepts out loud to friends or family, even if they don't have a technical background.  Focus on clarity, conciseness, and using precise terminology. Mock interviews are invaluable for this. Record yourself and analyze your communication style.
+3. **Coding Practice:** Leetcode and HackerRank are excellent resources. Focus on easy and medium difficulty problems to solidify the fundamentals. Prioritize quality over quantity and focus on understanding the solutions deeply.
+
+**Specific Examples to Improve:**
+
+*   **Q1 (Median):** The correct approach involves sorting the list (O(n log n) time) and then finding the middle element. Or, you can use a min-heap and a max-heap to find the median in O(n log n) time. A more advanced approach using quickselect can achieve O(n) average time complexity.
+*   **Q2 (Largest Contiguous Subarray Sum):** Kadane's Algorithm provides an optimal O(n) solution. The candidate's response hints at a sliding window, but the explanation is unclear and likely doesn't result in a correct or efficient solution.
+*   **All Behavioral Questions:** The responses are vague and lack specific examples. The candidate should use the STAR method (Situation, Task, Action, Result) to provide structured and compelling answers to behavioral questions.
+
+Without significant improvement in technical knowledge and communication skills, it will be challenging for the candidate to succeed in a software engineering role.
